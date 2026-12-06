@@ -1,0 +1,15 @@
+# Tested with torch 2.11 / torchvision 0.26 (Kaggle T4) and torch 2.15 / torchvision 0.29 (CPU)
+torch>=2.1
+torchvision>=0.16
+numpy
+pillow
+pandas
+scipy
+scikit-image
+pytorchcv
+timm
+lpips
+pyiqa
+torchmetrics[image]
+torch-fidelity
+torchattacks

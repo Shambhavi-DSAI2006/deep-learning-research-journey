@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and model weights (never commit)
+data/
+*.pth
+*.pt
+*.ckpt
+*.npz
+
+# Archives and raw run folders
+*.zip
+outputs/
+
+# Official repo clone (used as a reference only, not redistributed)
+official/
+
+# Secrets
+kaggle.json
+.env
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

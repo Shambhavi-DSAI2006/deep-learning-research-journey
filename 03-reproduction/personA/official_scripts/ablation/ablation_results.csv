@@ -1,0 +1,11 @@
+Model,Config,CCG_used,HighFreq_used,K,ASR%,SSIM,FID,LPIPS,L∞,L2,PSNR,Time/Img
+resnet50,Full (CCG + HighFreq),True,True,2280,100.00,0.9901,8.6747,0.0074,0.037707,2.0332,45.63,0.789s
+resnet50,No CCG (Random mask),False,True,2280,77.78,0.9884,0.8340,0.0046,0.034852,2.1583,45.11,0.756s
+resnet50,No CCG (No mask),False,True,2280,100.00,0.8604,44.4258,0.1252,0.038958,8.1522,33.56,0.758s
+resnet50,No HighFreq (CCG only),True,False,2280,100.00,0.9889,11.7499,0.0085,0.031373,2.1381,45.19,0.779s
+resnet50,Baseline (Vanilla PGD),False,False,2280,100.00,0.8511,56.3441,0.1299,0.031373,8.5246,33.17,0.750s
+efficientnet_b0,Full (CCG + HighFreq),True,True,100,24.32,0.9996,0.8469,0.0003,0.035809,0.5028,57.76,1.086s
+efficientnet_b0,No CCG (Random mask),False,True,100,2.70,0.9993,0.0317,0.0001,0.031093,0.4939,57.92,1.050s
+efficientnet_b0,No CCG (No mask),False,True,100,100.00,0.8508,68.4333,0.1339,0.039553,8.4742,33.23,1.083s
+efficientnet_b0,No HighFreq (CCG only),True,False,100,24.32,0.9996,0.9743,0.0003,0.031373,0.5197,57.47,1.093s
+efficientnet_b0,Baseline (Vanilla PGD),False,False,100,100.00,0.8412,78.0800,0.1411,0.031373,8.8544,32.84,1.035s

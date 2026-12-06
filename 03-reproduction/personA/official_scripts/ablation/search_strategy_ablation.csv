@@ -1,0 +1,5 @@
+Model,Strategy,Adaptive_used,Iterations,Total_Time_s,Best_K,Final_ASR%,Final_SSIM
+resnet50,Adaptive Grid Search,True,24,1322.14,2220.0,100.00,0.9904
+resnet50,Fixed-Step Grid Search (No Adaptive),False,41,2250.79,,97.22,0.9912
+efficientnet_b0,Adaptive Grid Search,True,41,2876.49,,100.00,0.9403
+efficientnet_b0,Fixed-Step Grid Search (No Adaptive),False,41,2938.59,,86.49,0.9919

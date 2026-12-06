@@ -1,0 +1,1 @@
+[{"id":"smoke","attack":"pgd","T":2},{"id":"smoke2","attack":"repo","k":500,"T":2},{"id":"smoke3","attack":"paper","k":500,"T":2,"step":"sign","target":"dynamic","mask_mode":"entry"}]

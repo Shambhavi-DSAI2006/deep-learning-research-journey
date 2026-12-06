@@ -1,0 +1,11 @@
+[
+ {"id":"abl_full","attack":"paper","k":4310,"step":"sign"},
+ {"id":"abl_no_freq","attack":"paper","k":4310,"step":"sign","use_freq":false},
+ {"id":"abl_ce_loss","attack":"paper","k":4310,"step":"sign","loss":"ce"},
+ {"id":"abl_random_mask","attack":"paper","k":4310,"step":"sign","mask_mode":"random"},
+ {"id":"abl_no_mask","attack":"paper","k":null,"step":"sign"},
+ {"id":"abl_entry_mask","attack":"paper","k":12930,"step":"sign","mask_mode":"entry"},
+ {"id":"abl_dynamic_target","attack":"paper","k":4310,"step":"sign","target":"dynamic"},
+ {"id":"abl_tau55","attack":"paper","k":4310,"step":"sign","tau":55},
+ {"id":"abl_lowpass_control_tau0","attack":"paper","k":4310,"step":"sign","tau":0}
+]

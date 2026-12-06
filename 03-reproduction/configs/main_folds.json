@@ -1,0 +1,5 @@
+[
+ {"id":"paper_sign_k4310","attack":"paper","k":4310,"step":"sign"},
+ {"id":"repo_k4310","attack":"repo","k":4310},
+ {"id":"pgd","attack":"pgd"}
+]

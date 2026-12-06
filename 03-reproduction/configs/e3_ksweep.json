@@ -1,0 +1,12 @@
+[
+ {"id":"clean","attack":"clean"},
+ {"id":"paper_raw_full_nofreq","attack":"paper","k":null,"step":"raw","use_freq":false},
+ {"id":"paper_sign_k1000","attack":"paper","k":1000,"step":"sign"},
+ {"id":"paper_sign_k2040","attack":"paper","k":2040,"step":"sign"},
+ {"id":"paper_sign_k4310","attack":"paper","k":4310,"step":"sign"},
+ {"id":"paper_sign_k9700","attack":"paper","k":9700,"step":"sign"},
+ {"id":"repo_k1000","attack":"repo","k":1000},
+ {"id":"repo_k2040","attack":"repo","k":2040},
+ {"id":"repo_k4310","attack":"repo","k":4310},
+ {"id":"repo_k9700","attack":"repo","k":9700}
+]

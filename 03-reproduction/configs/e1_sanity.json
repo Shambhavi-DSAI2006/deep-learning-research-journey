@@ -1,0 +1,8 @@
+[
+ {"id": "clean", "attack": "clean"},
+ {"id": "paper_raw_k4310", "attack": "paper", "k": 4310, "step": "raw"},
+ {"id": "paper_sign_k4310", "attack": "paper", "k": 4310, "step": "sign"},
+ {"id": "repo_k4310", "attack": "repo", "k": 4310, "normalize": true},
+ {"id": "repo_k4310_raw01", "attack": "repo", "k": 4310, "normalize": false},
+ {"id": "paper_sign_k4310_raw01", "attack": "paper", "k": 4310, "step": "sign", "normalize": false}
+]

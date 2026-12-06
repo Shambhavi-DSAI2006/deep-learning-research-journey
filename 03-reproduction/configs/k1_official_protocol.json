@@ -1,0 +1,10 @@
+[
+ {"id":"clean_raw01","attack":"clean","normalize":false},
+ {"id":"repo_raw01_k1000","attack":"repo","k":1000,"normalize":false},
+ {"id":"repo_raw01_k2040","attack":"repo","k":2040,"normalize":false},
+ {"id":"repo_raw01_k3000","attack":"repo","k":3000,"normalize":false},
+ {"id":"repo_raw01_k4310","attack":"repo","k":4310,"normalize":false},
+ {"id":"repo_raw01_k6000","attack":"repo","k":6000,"normalize":false},
+ {"id":"repo_raw01_k9700","attack":"repo","k":9700,"normalize":false},
+ {"id":"paperraw_raw01_k4310","attack":"paper","k":4310,"step":"raw","normalize":false}
+]

@@ -9,7 +9,8 @@ Writes  analysis/final_report.md               full report (anonymised: P01, P02
         analysis/fig_examples.png               example image pairs + magnified perturbations
         results/participant_key_PRIVATE.csv     P-id -> name (stays on this Mac, never share)
 
-Main set  = everyone who answered every attention check correctly (6-check version: one miss allowed).
+Main set  = everyone who answered every attention check correctly (6-check version: one miss allowed),
+            minus project members (they built the study, so their answers are not independent).
 Statistics:
   * detection rate with Wilson 95% CI and exact one-sided binomial test vs 50% (chance);
     Holm correction across the five attack methods;
@@ -92,6 +93,10 @@ for s in subs:
     if s["median_rt_s"] < FAST_MEDIAN_S: s["flags"].append("very fast")
     (kept if s["valid"] else dropped).append(s)
 
+# Project members (the study's own author) are left out of the main set: they built the study and know the attacks.
+members = [s for s in kept if "project member" in s["flags"]]
+kept = [s for s in kept if "project member" not in s["flags"]]
+
 
 def trials(people, kinds=("attack", "check")):
     return [dict(a, pid=s["pid"], devclass=s["devclass"]) for s in people for a in s["answers"] if a["kind"] in kinds]
@@ -169,10 +174,11 @@ L = []
 w = L.append
 w("# Human imperceptibility study: final results (ConvNeXt-B, Person B)\n")
 w(f"Collected 16 Dec 2026, 11:30-18:05, through a self-hosted web page. **{len(subs)} people took part; "
-  f"{len(kept)} passed every attention check and form the main analysis set**; {len(dropped)} were excluded.\n")
+  f"{len(kept)} passed every attention check and form the main analysis set**; {len(dropped)} were excluded for failing "
+  f"a check and {len(members)} project member ({', '.join(m['pid'] for m in members)}) was left out.\n")
 w("**Task (two-alternative forced choice).** Each screen shows the same photo twice: one is the original, the other has an "
   "adversarial perturbation. The participant clicks the photo that has something added and rates confidence (1 = guess, "
-  "3 = sure). Picking the altered photo 50% of the time means it cannot be seen; 100% means it is always seen.\n")
+  "3 = sure). Picking the altered photo 50% of the time means people cannot tell which is which; 100% means it is always seen.\n")
 w(f"**Stimuli.** {MAN['n_images']} ImageNet validation images that ConvNeXt-B classifies correctly, each attacked by five "
   f"methods at eps = 8/255 (Top-k mask with high-pass tau = 25 for the CoCoGen variants), every attack succeeding (100% ASR). "
   "Six heavy-noise attention checks (+-40/255, 16.5 dB). Pool: 80 attack pairs + 6 checks.\n")
@@ -180,7 +186,8 @@ w("**Procedure.** One practice screen with feedback (not scored), then 12 scored
   "different photos plus 2 attention checks, in random order with random left/right placement. The first participant "
   "took an earlier 86-screen version (6 checks, one miss allowed).\n")
 w("**Exclusion.** Anyone who missed an attention check (with 6 checks: more than one) is excluded, because those checks are "
-  "impossible to miss when paying attention.\n")
+  "impossible to miss when paying attention. A project member who took the study is also left out of every analysis, "
+  "because they built the stimuli and know what the attacks look like.\n")
 devs = defaultdict(int)
 for s in kept: devs[s["devclass"]] += 1
 w(f"Main set: {len(kept)} people ({devs['laptop/desktop']} laptop/desktop, {devs['phone']} phone), "
@@ -220,7 +227,7 @@ w(f"- sparse attacks only (PGD removed): slope {b2[1]:+.3f} (95% CI {b2[1] - 1.9
   f"z = {b2[1] / se2[1]:.2f}).\n")
 
 w("## 4. Robustness checks\n")
-w(f"Strict set = main set minus anyone flagged as a project member, a possible repeat taker, or very fast "
+w(f"Strict set = main set minus anyone flagged as a possible repeat taker or very fast "
   f"(median under {FAST_MEDIAN_S:.0f} s per screen): {len(kept) - len(strict)} removed "
   f"({', '.join(s['pid'] + ' ' + '/'.join(s['flags']) for s in kept if s['flags'])}), {len(strict)} remain.\n")
 w("| Method | Main set | Strict set | Laptop/desktop | Phone | Confident answers only (3 = sure) |")
@@ -297,7 +304,7 @@ rates = [100 * main[m]["rate"] for m in METHODS]
 err = [[100 * (main[m]["rate"] - main[m]["ci"][0]) for m in METHODS], [100 * (main[m]["ci"][1] - main[m]["rate"]) for m in METHODS]]
 colors = ["#2a6fdb", "#7aa6ea", "#7aa6ea", "#9aa3ad", "#d1495b"]
 bars = ax.bar(range(5), rates, yerr=err, capsize=5, color=colors, width=0.62, edgecolor="none", error_kw=dict(lw=1.2, ecolor="#333"))
-ax.axhline(50, ls="--", color="#555", lw=1.2); ax.text(-0.42, 51.2, "chance = invisible", ha="left", va="bottom", fontsize=8.5, color="#555")
+ax.axhline(50, ls="--", color="#555", lw=1.2); ax.text(-0.42, 51.2, "50% = chance (can't tell)", ha="left", va="bottom", fontsize=8.5, color="#555")
 for i, m in enumerate(METHODS):
     ax.text(i, 3, f"{st.mean(stim_psnr[m]):.1f} dB", ha="center", va="bottom", fontsize=8.5, color="white", fontweight="bold")
     ax.text(i, main[m]["ci"][1] * 100 + 1.5, f"{rates[i]:.0f}%", ha="center", va="bottom", fontsize=9.5, fontweight="bold")

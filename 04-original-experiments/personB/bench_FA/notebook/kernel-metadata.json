@@ -1,0 +1,16 @@
+{
+ "id": "arunyaarunya/cocogen-bench-fa",
+ "title": "cocogen-bench-fa",
+ "code_file": "bench_FA.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [
+  "ifigotin/imagenetmini-1000"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

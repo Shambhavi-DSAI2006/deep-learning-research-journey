@@ -1,0 +1,332 @@
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s] 13%|█▎        | 13.0M/97.8M [00:00<00:00, 135MB/s] 28%|██▊       | 27.5M/97.8M [00:00<00:00, 145MB/s] 42%|████▏     | 41.4M/97.8M [00:00<00:00, 105MB/s] 59%|█████▉    | 57.5M/97.8M [00:00<00:00, 126MB/s] 77%|███████▋  | 74.9M/97.8M [00:00<00:00, 143MB/s] 98%|█████████▊| 95.4M/97.8M [00:00<00:00, 165MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 148MB/s]
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /root/.cache/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+  0%|          | 0.00/233M [00:00<?, ?B/s]  8%|▊         | 19.8M/233M [00:00<00:01, 206MB/s] 18%|█▊        | 41.4M/233M [00:00<00:00, 218MB/s] 27%|██▋       | 62.9M/233M [00:00<00:00, 221MB/s] 36%|███▋      | 84.6M/233M [00:00<00:00, 223MB/s] 46%|████▌     | 106M/233M [00:00<00:00, 225MB/s]  55%|█████▍    | 128M/233M [00:00<00:00, 225MB/s] 64%|██████▍   | 149M/233M [00:00<00:00, 223MB/s] 73%|███████▎  | 171M/233M [00:00<00:00, 224MB/s] 82%|████████▏ | 192M/233M [00:00<00:00, 222MB/s] 92%|█████████▏| 214M/233M [00:01<00:00, 222MB/s]100%|██████████| 233M/233M [00:01<00:00, 223MB/s]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_koniq_ckpt-e95806b9.pth" to /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+
+  0%|          | 0.00/104M [00:00<?, ?B/s]  0%|          | 128k/104M [00:00<08:12, 220kB/s] 14%|█▍        | 15.0M/104M [00:00<00:03, 30.3MB/s] 30%|██▉       | 30.8M/104M [00:00<00:01, 59.5MB/s] 43%|████▎     | 44.6M/104M [00:00<00:00, 79.8MB/s] 59%|█████▊    | 60.6M/104M [00:00<00:00, 102MB/s]  73%|███████▎  | 76.0M/104M [00:01<00:00, 117MB/s] 89%|████████▊ | 91.8M/104M [00:01<00:00, 130MB/s]100%|██████████| 104M/104M [00:01<00:00, 85.6MB/s]
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|          | 0.00/91.2M [00:00<?, ?B/s] 24%|██▎       | 21.5M/91.2M [00:00<00:00, 225MB/s] 47%|████▋     | 43.0M/91.2M [00:00<00:00, 206MB/s] 77%|███████▋  | 70.1M/91.2M [00:00<00:00, 228MB/s]100%|██████████| 91.2M/91.2M [00:00<00:00, 200MB/s]
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+spgd k=6000 o=400 16/200 2s
+spgd k=6000 o=400 32/200 3s
+spgd k=6000 o=400 48/200 4s
+spgd k=6000 o=400 64/200 5s
+spgd k=6000 o=400 80/200 6s
+spgd k=6000 o=400 96/200 7s
+spgd k=6000 o=400 112/200 8s
+spgd k=6000 o=400 128/200 9s
+spgd k=6000 o=400 144/200 10s
+spgd k=6000 o=400 160/200 11s
+spgd k=6000 o=400 176/200 12s
+spgd k=6000 o=400 192/200 13s
+spgd k=6000 o=400 200/200 14s
+{"id": "spgd_k6000", "offset": 400, "asr": 100.0, "psnr": 43.253677918451366, "l0_pix_8bit": 5993.181818181818, "lowfreq_frac": 0.04466203082936494, "offsupp_frac": 0.0, "seconds": 13.970183610916138}
+spgdU k=6000 o=400 16/200 1s
+spgdU k=6000 o=400 32/200 2s
+spgdU k=6000 o=400 48/200 3s
+spgdU k=6000 o=400 64/200 4s
+spgdU k=6000 o=400 80/200 4s
+spgdU k=6000 o=400 96/200 5s
+spgdU k=6000 o=400 112/200 6s
+spgdU k=6000 o=400 128/200 7s
+spgdU k=6000 o=400 144/200 8s
+spgdU k=6000 o=400 160/200 9s
+spgdU k=6000 o=400 176/200 10s
+spgdU k=6000 o=400 192/200 11s
+spgdU k=6000 o=400 200/200 11s
+{"id": "spgdU_k6000", "offset": 400, "asr": 100.0, "psnr": 16.9500702872914, "l0_pix_8bit": 5996.44055944056, "lowfreq_frac": 0.06514639491675718, "offsupp_frac": 0.0, "seconds": 11.37148118019104}
+srs k=6000 o=400 16/200 1s
+srs k=6000 o=400 32/200 2s
+srs k=6000 o=400 48/200 3s
+srs k=6000 o=400 64/200 4s
+srs k=6000 o=400 80/200 6s
+srs k=6000 o=400 96/200 6s
+srs k=6000 o=400 112/200 9s
+srs k=6000 o=400 128/200 10s
+srs k=6000 o=400 144/200 11s
+srs k=6000 o=400 160/200 12s
+srs k=6000 o=400 176/200 15s
+srs k=6000 o=400 192/200 16s
+srs k=6000 o=400 200/200 18s
+{"id": "srs_k6000", "offset": 400, "asr": 100.0, "psnr": 14.088002981567746, "l0_pix_8bit": 5991.944055944056, "lowfreq_frac": 0.06413088941550275, "offsupp_frac": 0.0, "seconds": 17.802644729614258}
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+spgd k=6000 o=400 16/200 2s
+spgd k=6000 o=400 32/200 3s
+spgd k=6000 o=400 48/200 4s
+spgd k=6000 o=400 64/200 5s
+spgd k=6000 o=400 80/200 6s
+spgd k=6000 o=400 96/200 7s
+spgd k=6000 o=400 112/200 7s
+spgd k=6000 o=400 128/200 8s
+spgd k=6000 o=400 144/200 9s
+spgd k=6000 o=400 160/200 10s
+spgd k=6000 o=400 176/200 11s
+spgd k=6000 o=400 192/200 12s
+spgd k=6000 o=400 200/200 12s
+{"id": "spgd_k6000", "offset": 400, "asr": 100.0, "psnr": 43.064847524952576, "l0_pix_8bit": 5992.519736842105, "lowfreq_frac": 0.044805411926314244, "offsupp_frac": 0.0, "seconds": 12.314646005630493}
+spgdU k=6000 o=400 16/200 1s
+spgdU k=6000 o=400 32/200 1s
+spgdU k=6000 o=400 48/200 2s
+spgdU k=6000 o=400 64/200 3s
+spgdU k=6000 o=400 80/200 4s
+spgdU k=6000 o=400 96/200 4s
+spgdU k=6000 o=400 112/200 5s
+spgdU k=6000 o=400 128/200 6s
+spgdU k=6000 o=400 144/200 7s
+spgdU k=6000 o=400 160/200 7s
+spgdU k=6000 o=400 176/200 8s
+spgdU k=6000 o=400 192/200 9s
+spgdU k=6000 o=400 200/200 9s
+{"id": "spgdU_k6000", "offset": 400, "asr": 100.0, "psnr": 17.00478933810369, "l0_pix_8bit": 5995.355263157895, "lowfreq_frac": 0.06332967177730153, "offsupp_frac": 0.0, "seconds": 9.408931016921997}
+srs k=6000 o=400 16/200 1s
+srs k=6000 o=400 32/200 9s
+srs k=6000 o=400 48/200 10s
+srs k=6000 o=400 64/200 11s
+srs k=6000 o=400 80/200 19s
+srs k=6000 o=400 96/200 20s
+srs k=6000 o=400 112/200 22s
+srs k=6000 o=400 128/200 23s
+srs k=6000 o=400 144/200 27s
+srs k=6000 o=400 160/200 35s
+srs k=6000 o=400 176/200 39s
+srs k=6000 o=400 192/200 40s
+srs k=6000 o=400 200/200 43s
+{"id": "srs_k6000", "offset": 400, "asr": 100.0, "psnr": 14.059044768692969, "l0_pix_8bit": 5990.4671052631575, "lowfreq_frac": 0.06456868635212683, "offsupp_frac": 0.0, "seconds": 43.03402590751648}
+/usr/local/lib/python3.13/dist-packages/robustbench/loaders.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+spgd k=6000 o=400 16/200 23s
+spgd k=6000 o=400 32/200 46s
+spgd k=6000 o=400 48/200 60s
+spgd k=6000 o=400 64/200 87s
+spgd k=6000 o=400 80/200 108s
+spgd k=6000 o=400 96/200 120s
+spgd k=6000 o=400 112/200 140s
+spgd k=6000 o=400 128/200 156s
+spgd k=6000 o=400 144/200 176s
+spgd k=6000 o=400 160/200 195s
+spgd k=6000 o=400 176/200 214s
+spgd k=6000 o=400 192/200 231s
+spgd k=6000 o=400 200/200 243s
+{"id": "spgd_k6000", "offset": 400, "asr": 38.13559322033898, "psnr": 40.406329276954764, "l0_pix_8bit": 5997.313559322034, "lowfreq_frac": 0.1117156405524364, "offsupp_frac": 0.0, "seconds": 243.32639861106873}
+saif k=6000 o=400 16/200 16s
+saif k=6000 o=400 32/200 30s
+saif k=6000 o=400 48/200 44s
+saif k=6000 o=400 64/200 58s
+saif k=6000 o=400 80/200 72s
+saif k=6000 o=400 96/200 87s
+saif k=6000 o=400 112/200 101s
+saif k=6000 o=400 128/200 115s
+saif k=6000 o=400 144/200 129s
+saif k=6000 o=400 160/200 144s
+saif k=6000 o=400 176/200 158s
+saif k=6000 o=400 192/200 172s
+saif k=6000 o=400 200/200 180s
+{"id": "saif_k6000", "offset": 400, "asr": 52.54237288135594, "psnr": 39.55576757127623, "l0_pix_8bit": 5999.9915254237285, "lowfreq_frac": 0.18632582986741933, "offsupp_frac": 0.0, "seconds": 180.35471844673157}
+v2 k=20000 o=400 16/200 93s
+v2 k=20000 o=400 32/200 176s
+v2 k=20000 o=400 48/200 258s
+v2 k=20000 o=400 64/200 340s
+v2 k=20000 o=400 80/200 423s
+v2 k=20000 o=400 96/200 506s
+v2 k=20000 o=400 112/200 588s
+v2 k=20000 o=400 128/200 670s
+v2 k=20000 o=400 144/200 752s
+v2 k=20000 o=400 160/200 835s
+v2 k=20000 o=400 176/200 919s
+v2 k=20000 o=400 192/200 1002s
+v2 k=20000 o=400 200/200 1044s
+{"id": "v2_k20000", "offset": 400, "asr": 29.66101694915254, "psnr": 36.073733559591446, "l0_pix_8bit": 19936.838983050846, "lowfreq_frac": 4.055568782281494e-07, "offsupp_frac": 0.0, "seconds": 1044.213237285614}
+/usr/local/lib/python3.13/dist-packages/robustbench/loaders.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+spgd k=6000 o=400 8/200 29s
+spgd k=6000 o=400 16/200 47s
+spgd k=6000 o=400 24/200 107s
+spgd k=6000 o=400 32/200 152s
+spgd k=6000 o=400 40/200 197s
+spgd k=6000 o=400 48/200 216s
+spgd k=6000 o=400 56/200 261s
+spgd k=6000 o=400 64/200 306s
+spgd k=6000 o=400 72/200 343s
+spgd k=6000 o=400 80/200 388s
+spgd k=6000 o=400 88/200 418s
+spgd k=6000 o=400 96/200 480s
+spgd k=6000 o=400 104/200 506s
+spgd k=6000 o=400 112/200 576s
+spgd k=6000 o=400 120/200 624s
+spgd k=6000 o=400 128/200 650s
+spgd k=6000 o=400 136/200 677s
+spgd k=6000 o=400 144/200 722s
+spgd k=6000 o=400 152/200 749s
+spgd k=6000 o=400 160/200 794s
+spgd k=6000 o=400 168/200 853s
+spgd k=6000 o=400 176/200 880s
+spgd k=6000 o=400 184/200 932s
+spgd k=6000 o=400 192/200 959s
+spgd k=6000 o=400 200/200 1015s
+{"id": "spgd_k6000", "offset": 400, "asr": 23.61111111111111, "psnr": 39.870174009337646, "l0_pix_8bit": 5999.729166666667, "lowfreq_frac": 0.16635876831322202, "offsupp_frac": 0.0, "seconds": 1015.1893529891968}
+saif k=6000 o=400 8/200 30s
+saif k=6000 o=400 16/200 54s
+saif k=6000 o=400 24/200 78s
+saif k=6000 o=400 32/200 102s
+saif k=6000 o=400 40/200 126s
+saif k=6000 o=400 48/200 150s
+saif k=6000 o=400 56/200 174s
+saif k=6000 o=400 64/200 198s
+saif k=6000 o=400 72/200 222s
+saif k=6000 o=400 80/200 246s
+saif k=6000 o=400 88/200 270s
+saif k=6000 o=400 96/200 294s
+saif k=6000 o=400 104/200 317s
+saif k=6000 o=400 112/200 342s
+saif k=6000 o=400 120/200 366s
+saif k=6000 o=400 128/200 389s
+saif k=6000 o=400 136/200 413s
+saif k=6000 o=400 144/200 437s
+saif k=6000 o=400 152/200 461s
+saif k=6000 o=400 160/200 485s
+saif k=6000 o=400 168/200 509s
+saif k=6000 o=400 176/200 533s
+saif k=6000 o=400 184/200 556s
+saif k=6000 o=400 192/200 580s
+saif k=6000 o=400 200/200 604s
+{"id": "saif_k6000", "offset": 400, "asr": 31.25, "psnr": 39.386621855129725, "l0_pix_8bit": 6000.0, "lowfreq_frac": 0.2890315916168684, "offsupp_frac": 0.0, "seconds": 604.0597503185272}
+v2 k=20000 o=400 8/200 59s
+v2 k=20000 o=400 16/200 107s
+v2 k=20000 o=400 24/200 156s
+v2 k=20000 o=400 32/200 204s
+v2 k=20000 o=400 40/200 252s
+v2 k=20000 o=400 48/200 300s
+v2 k=20000 o=400 56/200 349s
+v2 k=20000 o=400 64/200 395s
+v2 k=20000 o=400 72/200 444s
+v2 k=20000 o=400 80/200 492s
+v2 k=20000 o=400 88/200 541s
+v2 k=20000 o=400 96/200 589s
+v2 k=20000 o=400 104/200 637s
+v2 k=20000 o=400 112/200 685s
+v2 k=20000 o=400 120/200 734s
+v2 k=20000 o=400 128/200 783s
+v2 k=20000 o=400 136/200 832s
+v2 k=20000 o=400 144/200 880s
+v2 k=20000 o=400 152/200 930s
+v2 k=20000 o=400 160/200 978s
+v2 k=20000 o=400 168/200 1027s
+v2 k=20000 o=400 176/200 1075s
+v2 k=20000 o=400 184/200 1124s
+v2 k=20000 o=400 192/200 1173s
+v2 k=20000 o=400 200/200 1221s
+{"id": "v2_k20000", "offset": 400, "asr": 19.444444444444446, "psnr": 36.03010632057213, "l0_pix_8bit": 19969.020833333332, "lowfreq_frac": 2.8230053935694337e-07, "offsupp_frac": 0.0, "seconds": 1220.8782577514648}
+/usr/local/lib/python3.13/dist-packages/robustbench/loaders.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+Loading pretrained model MUSIQ from /root/.cache/torch/hub/pyiqa/musiq_koniq_ckpt-e95806b9.pth
+spgd k=6000 o=400 8/200 51s
+spgd k=6000 o=400 16/200 74s
+spgd k=6000 o=400 24/200 141s
+spgd k=6000 o=400 32/200 190s
+spgd k=6000 o=400 40/200 248s
+spgd k=6000 o=400 48/200 271s
+spgd k=6000 o=400 56/200 320s
+spgd k=6000 o=400 64/200 369s
+spgd k=6000 o=400 72/200 410s
+spgd k=6000 o=400 80/200 459s
+spgd k=6000 o=400 88/200 508s
+spgd k=6000 o=400 96/200 576s
+spgd k=6000 o=400 104/200 606s
+spgd k=6000 o=400 112/200 674s
+spgd k=6000 o=400 120/200 723s
+spgd k=6000 o=400 128/200 754s
+spgd k=6000 o=400 136/200 803s
+spgd k=6000 o=400 144/200 851s
+spgd k=6000 o=400 152/200 874s
+spgd k=6000 o=400 160/200 932s
+spgd k=6000 o=400 168/200 981s
+spgd k=6000 o=400 176/200 1012s
+spgd k=6000 o=400 184/200 1071s
+spgd k=6000 o=400 192/200 1102s
+spgd k=6000 o=400 200/200 1168s
+{"id": "spgd_k6000", "offset": 400, "asr": 19.58041958041958, "psnr": 39.8663402718791, "l0_pix_8bit": 5999.475524475524, "lowfreq_frac": 0.18122870955923387, "offsupp_frac": 0.0, "seconds": 1168.5094256401062}
+saif k=6000 o=400 8/200 33s
+saif k=6000 o=400 16/200 59s
+saif k=6000 o=400 24/200 85s
+saif k=6000 o=400 32/200 111s
+saif k=6000 o=400 40/200 137s
+saif k=6000 o=400 48/200 163s
+saif k=6000 o=400 56/200 189s
+saif k=6000 o=400 64/200 216s
+saif k=6000 o=400 72/200 242s
+saif k=6000 o=400 80/200 268s
+saif k=6000 o=400 88/200 294s
+saif k=6000 o=400 96/200 320s
+saif k=6000 o=400 104/200 346s
+saif k=6000 o=400 112/200 372s
+saif k=6000 o=400 120/200 398s
+saif k=6000 o=400 128/200 424s
+saif k=6000 o=400 136/200 450s
+saif k=6000 o=400 144/200 476s
+saif k=6000 o=400 152/200 502s
+saif k=6000 o=400 160/200 529s
+saif k=6000 o=400 168/200 555s
+saif k=6000 o=400 176/200 581s
+saif k=6000 o=400 184/200 607s
+saif k=6000 o=400 192/200 633s
+saif k=6000 o=400 200/200 659s
+{"id": "saif_k6000", "offset": 400, "asr": 30.069930069930066, "psnr": 39.386110633814326, "l0_pix_8bit": 6000.0, "lowfreq_frac": 0.35200336977743624, "offsupp_frac": 0.0, "seconds": 658.8924145698547}
+v2 k=20000 o=400 8/200 59s
+v2 k=20000 o=400 16/200 109s
+v2 k=20000 o=400 24/200 158s
+v2 k=20000 o=400 32/200 207s
+v2 k=20000 o=400 40/200 256s
+v2 k=20000 o=400 48/200 305s
+v2 k=20000 o=400 56/200 354s
+v2 k=20000 o=400 64/200 403s
+v2 k=20000 o=400 72/200 452s
+v2 k=20000 o=400 80/200 502s
+v2 k=20000 o=400 88/200 551s
+v2 k=20000 o=400 96/200 601s
+v2 k=20000 o=400 104/200 650s
+v2 k=20000 o=400 112/200 698s
+v2 k=20000 o=400 120/200 747s
+v2 k=20000 o=400 128/200 797s
+v2 k=20000 o=400 136/200 846s
+v2 k=20000 o=400 144/200 895s
+v2 k=20000 o=400 152/200 945s
+v2 k=20000 o=400 160/200 993s
+v2 k=20000 o=400 168/200 1043s
+v2 k=20000 o=400 176/200 1092s
+v2 k=20000 o=400 184/200 1142s
+v2 k=20000 o=400 192/200 1192s
+v2 k=20000 o=400 200/200 1241s
+{"id": "v2_k20000", "offset": 400, "asr": 18.181818181818183, "psnr": 36.10654878308999, "l0_pix_8bit": 19966.195804195806, "lowfreq_frac": 4.0322687215211973e-07, "offsupp_frac": 0.0, "seconds": 1240.6853239536285}
